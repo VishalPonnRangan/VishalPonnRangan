@@ -1,0 +1,85 @@
+name: Update Profile Stats Cards
+
+on:
+  # Run automatically every day at 03:00 UTC
+  schedule:
+    - cron: "0 3 * * *"
+
+  # Allow manual execution from the Actions tab
+  workflow_dispatch:
+
+  # Run on pushes to main that modify this workflow
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/stats.yml"
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Ensure profile output directory exists
+        run: mkdir -p profile
+
+      # Dark mode cards (warm obsidian + brushed amber/gold)
+      - name: Generate GitHub stats card (dark)
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&show_icons=true&rank_icon=github&bg_color=1A1714&title_color=E5A93C&text_color=F3EDE4&icon_color=F5C76B&border_color=3A332B&ring_color=E5A93C
+          path: profile/stats-dark.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Generate top languages card (dark)
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=6&bg_color=1A1714&title_color=E5A93C&text_color=F3EDE4&border_color=3A332B
+          path: profile/top-langs-dark.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Generate streak stats card (dark)
+        uses: DenverCoder1/github-readme-streak-stats@v1
+        with:
+          options: user=${{ github.repository_owner }}&background=1A1714&border=3A332B&stroke=3A332B&ring=E5A93C&fire=F5C76B&currStreakNum=F3EDE4&sideNums=F3EDE4&currStreakLabel=E5A93C&sideLabels=A89F91&dates=A89F91
+          path: profile/streak-dark.svg
+
+      # Light mode cards (warm ivory + bronze/amber)
+      - name: Generate GitHub stats card (light)
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&show_icons=true&rank_icon=github&bg_color=FBF8F3&title_color=B87A1E&text_color=231F1A&icon_color=C98B27&border_color=DFD5C6&ring_color=B87A1E
+          path: profile/stats-light.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Generate top languages card (light)
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=6&bg_color=FBF8F3&title_color=B87A1E&text_color=231F1A&border_color=DFD5C6
+          path: profile/top-langs-light.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Generate streak stats card (light)
+        uses: DenverCoder1/github-readme-streak-stats@v1
+        with:
+          options: user=${{ github.repository_owner }}&background=FBF8F3&border=DFD5C6&stroke=DFD5C6&ring=B87A1E&fire=C98B27&currStreakNum=231F1A&sideNums=231F1A&currStreakLabel=B87A1E&sideLabels=6E655A&dates=6E655A
+          path: profile/streak-light.svg
+
+      - name: Commit and push updated SVG cards
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile/*.svg
+          git diff --cached --quiet || git commit -m "chore: update profile stats cards"
+          git push

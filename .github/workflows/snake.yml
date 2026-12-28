@@ -1,0 +1,44 @@
+name: Generate Contribution Snake
+
+on:
+  # Run automatically every day at 00:00 UTC
+  schedule:
+    - cron: "0 0 * * *"
+
+  # Allow manual execution from the Actions tab
+  workflow_dispatch:
+
+  # Run on pushes to main that modify this workflow
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/snake.yml"
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate warm monochrome & amber snake SVGs
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-snake-dark.svg?color_snake=#E5A93C&color_dots=#1F1B17,#5A411B,#8C5E1A,#C98B27,#F5C76B
+            dist/github-snake.svg?color_snake=#B87A1E&color_dots=#EFE9DF,#F3D89E,#E5B559,#C98B27,#8C5E1A
+
+      - name: Publish snake SVGs to output branch
+        uses: crazy-max/ghaction-github-pages@v3.1.0
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
