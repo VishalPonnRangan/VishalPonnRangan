@@ -6,7 +6,7 @@
 <br/><br/>
 
 <!-- Animated Typing Header -->
-<a href="https://github.com/VishalRangan">
+<a href="https://github.com/VishalPonnRangan">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3200&pause=1100&color=E5A93C&center=true&vCenter=true&width=720&lines=AI+%26+Data+Science+Graduate+%C2%B7+Chennai%2C+India;Building+AI%2FML+%26+Computer+Vision+Systems;Full-Stack+Web+Engineering+%C2%B7+Java+%26+Spring;Robotics+Simulation+in+Webots+%C2%B7+DevOps+%26+Web3" alt="Typing SVG" />
 </a>
 
@@ -118,13 +118,13 @@ I'm **G. Vishal Ponn Rangan**, an **AI & Data Science** graduate based in **Chen
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./profile/stats-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./profile/stats-light.svg" />
-    <img alt="VishalRangan GitHub Stats" src="./profile/stats-dark.svg" height="170" />
+    <img alt="VishalPonnRangan GitHub Stats" src="./profile/stats-dark.svg" height="170" />
   </picture>
   &nbsp;
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./profile/top-langs-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./profile/top-langs-light.svg" />
-    <img alt="VishalRangan Top Languages" src="./profile/top-langs-dark.svg" height="170" />
+    <img alt="VishalPonnRangan Top Languages" src="./profile/top-langs-dark.svg" height="170" />
   </picture>
 </p>
 
@@ -133,16 +133,16 @@ I'm **G. Vishal Ponn Rangan**, an **AI & Data Science** graduate based in **Chen
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./profile/streak-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./profile/streak-light.svg" />
-    <img alt="VishalRangan GitHub Streak" src="./profile/streak-dark.svg" width="520" />
+    <img alt="VishalPonnRangan GitHub Streak" src="./profile/streak-dark.svg" width="520" />
   </picture>
 </p>
 
 <!-- Activity Graph -->
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=VishalRangan&bg_color=1A1714&color=A89F91&line=E5A93C&point=F5C76B&area=true&area_color=E5A93C&title_color=E5A93C&hide_border=false&custom_title=Contribution%20Activity" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=VishalRangan&bg_color=FBF8F3&color=6E655A&line=B87A1E&point=C98B27&area=true&area_color=E5A93C&title_color=B87A1E&hide_border=false&custom_title=Contribution%20Activity" />
-    <img alt="VishalRangan Contribution Activity Graph" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=VishalRangan&bg_color=1A1714&color=A89F91&line=E5A93C&point=F5C76B&area=true&area_color=E5A93C&title_color=E5A93C&hide_border=false&custom_title=Contribution%20Activity" width="96%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=VishalPonnRangan&bg_color=1A1714&color=A89F91&line=E5A93C&point=F5C76B&area=true&area_color=E5A93C&title_color=E5A93C&hide_border=false&custom_title=Contribution%20Activity" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=VishalPonnRangan&bg_color=FBF8F3&color=6E655A&line=B87A1E&point=C98B27&area=true&area_color=E5A93C&title_color=B87A1E&hide_border=false&custom_title=Contribution%20Activity" />
+    <img alt="VishalPonnRangan Contribution Activity Graph" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=VishalPonnRangan&bg_color=1A1714&color=A89F91&line=E5A93C&point=F5C76B&area=true&area_color=E5A93C&title_color=E5A93C&hide_border=false&custom_title=Contribution%20Activity" width="96%" />
   </picture>
 </p>
 
@@ -158,9 +158,9 @@ I'm **G. Vishal Ponn Rangan**, an **AI & Data Science** graduate based in **Chen
 
 <!-- Auto-generated daily by .github/workflows/snake.yml onto the output branch -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VishalRangan/VishalRangan/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/VishalRangan/VishalRangan/output/github-snake.svg" />
-  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/VishalRangan/VishalRangan/output/github-snake-dark.svg" width="96%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VishalPonnRangan/VishalPonnRangan/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/VishalPonnRangan/VishalPonnRangan/output/github-snake.svg" />
+  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/VishalPonnRangan/VishalPonnRangan/output/github-snake-dark.svg" width="96%" />
 </picture>
 
 </div>
